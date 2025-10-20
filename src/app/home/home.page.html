@@ -1,20 +1,19 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
+  <ion-toolbar color="primary">
+    <ion-title class="ion-text-center">
+      Bienvenid@
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="home-container">
+    <h2 class="welcome-text">¡Hola! 👋</h2>
+    <p class="subtitle">Explora tu perfil desde aquí</p>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <ion-button routerLink="/perfil" color="success" expand="block" class="profile-button">
+      <ion-icon name="person-outline" slot="start"></ion-icon>
+      Ir al Perfil
+    </ion-button>
   </div>
 </ion-content>

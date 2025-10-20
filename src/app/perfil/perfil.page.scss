@@ -1,0 +1,80 @@
+ion-content {
+  --background: linear-gradient(to bottom right, #e3f2fd, #bbdefb);
+}
+
+.user-card {
+  text-align: center;
+  margin-top: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border-radius: 15px;
+  background: #ffffff;
+
+  ion-icon {
+    font-size: 70px;
+    margin-bottom: 10px;
+  }
+
+  .user-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0d47a1;
+    margin-bottom: 5px;
+  }
+
+  .user-email {
+    color: #1565c0;
+    font-size: 15px;
+  }
+}
+
+.form-card {
+  margin-top: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  background: #fafafa;
+
+  ion-item {
+    --background: transparent;
+    margin-bottom: 8px;
+  }
+
+  ion-label {
+    color: #0d47a1;
+    font-weight: 500;
+  }
+
+  ion-input {
+    --background: #ffffff;
+    --color: #000000; /* 👈 texto negro */
+    --placeholder-color: #757575; /* 👈 color del placeholder */
+    --padding-start: 10px;
+    --padding-end: 10px;
+    border: 1px solid #c5cae9;
+    border-radius: 8px;
+    margin-top: 5px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 25px;
+  gap: 15px;
+
+  ion-button {
+    width: 80%;
+    --border-radius: 25px;
+    font-weight: bold;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  ion-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.25);
+  }
+}

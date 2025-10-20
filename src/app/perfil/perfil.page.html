@@ -1,0 +1,56 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title class="ion-text-center">Perfil de Usuario</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+
+  <!-- Tarjeta con la info del usuario -->
+  <ion-card class="user-card">
+    <ion-card-content class="ion-text-center">
+      <ion-icon name="person-circle-outline" size="large" color="primary"></ion-icon>
+      <h2 class="user-name">Ariana</h2>
+      <p class="user-email">amrodriguez@sudamericano.edu.ec</p>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Tarjeta con inputs -->
+  <ion-card class="form-card">
+    <ion-card-content>
+      <ion-item>
+        <ion-label position="stacked">Nombre completo</ion-label>
+        <ion-input placeholder="Ingrese su nombre"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Correo</ion-label>
+        <ion-input placeholder="Ingrese su correo"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Teléfono</ion-label>
+        <ion-input placeholder="Ingrese su número"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Dirección</ion-label>
+        <ion-input placeholder="Ingrese su dirección"></ion-input>
+      </ion-item>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Botones -->
+  <div class="button-group">
+    <ion-button color="success">
+      <ion-icon name="save-outline" slot="start"></ion-icon>
+      Guardar Cambios
+    </ion-button>
+
+    <ion-button color="medium" routerLink="/home">
+      <ion-icon name="home-outline" slot="start"></ion-icon>
+      Regresar
+    </ion-button>
+  </div>
+
+</ion-content>
